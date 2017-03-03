@@ -1,6 +1,6 @@
-# Swagger 설치
+## Swagger Editor 설치
 
-## NodeJS
+### NodeJS
 https://nodejs.org/en/ 에서 다운로드하여 설치  
 설치완료시 다음과 같은 메시지
 ~~~~
@@ -11,6 +11,7 @@ npm was installed at
 Make sure that /usr/local/bin is in your $PATH.
 ~~~~
 
+### swagger-editor 실행
 http-server 설치 및 swagger-editor 다운로드 및 실행(https://github.com/swagger-api/swagger-editor)
 ~~~~
 npm install -g http-server
@@ -24,6 +25,22 @@ http-server swagger-editor
 http://127.0.0.1:8080/
 ~~~~
 
+## Swagger Codegen
+- Prerequisites : Java, version 7 or higher
+
+### 설치(Homebrew)
+- brew install swagger-codegen
+
+### 설치(Maven)
+- https://oss.sonatype.org/content/repositories/releases/io/swagger/swagger-codegen-cli/2.2.1/swagger-codegen-cli-2.2.1.jar 다운로드
+
+### 실행
+java -jar swagger-codegen-cli-2.2.1.jar
+
+
+
+
+## Swagger UI
 
 
 
