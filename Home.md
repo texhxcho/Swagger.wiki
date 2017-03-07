@@ -37,7 +37,8 @@ http://127.0.0.1:8080/
 ### 실행
 java -jar swagger-codegen-cli-2.2.1.jar
 
-
+### YAML
+규격서 작성시 YAML 문법을 사용함  참고로 MarkDown 을 사용하는 Apiary 가 있음
 
 
 ## Swagger UI
