@@ -26,6 +26,23 @@ public class SwaggerConfig {
 }
 ~~~~
 
+### Configuration Without Spring Boot
+~~~~
+@Configuration
+@EnableWebMvc
+@Import(SwaggerConfig.class)
+public class SpringConfig extends WebMvcConfigurerAdapter {
+	@Override
+	public void addResourceHandlers(ResourceHandlerRegistry registry) {
+	    registry.addResourceHandler("swagger-ui.html")
+	      .addResourceLocations("classpath:/META-INF/resources/");
+	 
+	    registry.addResourceHandler("/webjars/**")
+	      .addResourceLocations("classpath:/META-INF/resources/webjars/");
+	}
+}
+~~~~
+
 ### Swagger-ui 확인
 - Dependency 추가
 ~~~~
