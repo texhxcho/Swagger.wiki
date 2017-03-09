@@ -27,7 +27,16 @@ public class SwaggerConfig {
 ~~~~
 
 ### Swagger-ui 확인
-localhost:8080/swagger-ui.html 로 확인
+- Dependency 추가
+~~~~
+<dependency>
+    <groupId>io.springfox</groupId>
+    <artifactId>springfox-swagger-ui</artifactId>
+    <version>2.4.0</version>
+</dependency>
+~~~~~
+- swagger-ui.html 
+localhost:8080/{CONTEXT_ROOT}/swagger-ui.html 로 확인
 
 ### Swagger-ui 기능 테스트
 각 Api 문서에서 "Try it out!" 을 클릭하여 필요 parameter 를 입력하고 테스트
