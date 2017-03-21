@@ -1,5 +1,7 @@
 ## Swagger Editor 설치
 
+본 위키는 NodeJS 를 이용하여 Local 에서 swagger-editor 를 구동하는 방법에 대해 기술한다.
+
 ### NodeJS
 https://nodejs.org/en/ 에서 다운로드하여 설치  
 설치완료시 다음과 같은 메시지
