@@ -29,7 +29,7 @@ http://127.0.0.1:8080/
 
 ### swagger-editor 사용시 주의 사항
 - definitions 하위의 model 부터 정의해야 함
-- PathVariable 사용시 "_" 사용하지 말것
+- PathVariable 사용시 "_" 사용하지 말것, 파라미터는 카멜케이스 사용할 것.
 
 
 ## Swagger Codegen
