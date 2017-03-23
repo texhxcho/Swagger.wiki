@@ -27,6 +27,11 @@ http-server swagger-editor
 http://127.0.0.1:8080/
 ~~~~
 
+### swagger-editor 사용시 주의 사항
+- definitions 하위의 model 부터 정의해야 함
+- PathVariable 사용시 "_" 사용하지 말것
+
+
 ## Swagger Codegen
 - Prerequisites : Java, version 7 or higher
 
